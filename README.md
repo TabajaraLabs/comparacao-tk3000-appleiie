@@ -33,3 +33,7 @@ Esquema e placa (KiCad 10) de duas adaptadoras, uma para a MMU e outra para a IO
 - Emulador do TK3000 de Fábio Belavenuto (FBLabs).
 
 Licenças: ver `LICENSE` e `LICENSE_NOTA.md`.
+
+## Licença
+
+Conteúdo original sob **CC BY‑NC 4.0**: uso livre, inclusive em outros projetos, **desde que citada a origem (Tabajara Labs)** e **sem fins comerciais**. Detalhes em [`LICENCA.md`](LICENCA.md); texto legal em `LICENSE`. Material de terceiros mantém as licenças originais.
