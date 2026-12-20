@@ -12,7 +12,7 @@
 | `docs/Analise_Hardware_TK3000_v1.03.pdf` | Análise completa do esquema: blocos, diferenças de pinagem da MMU/IOU, subsistema do Z80 (teclado), vídeo PAL-M, slots, quadro de diferenças e a ideia do adaptador USB |
 | `z80/` | Listagem desmontada da ROM do Z80 do teclado (`tk3000.e13`, 8 KB) |
 | `roms/tk3000/` | Dumps das ROMs da placa do TK3000 //e (ver `roms/README.md`) |
-| `adaptadoras/` | PDFs do esquema e da placa das adaptadoras **MMU** e **IOU** (plugue DIP‑40 no soquete do TK3000, soquete DIP‑40 para o chip do Apple IIe) e as tabelas de pinos em `LEIA-ME_v1.01.pdf`. Os arquivos KiCad não são publicados aqui |
+| `adaptadoras/` | PDFs do esquema e da placa das adaptadoras **MMU** e **IOU** (plugue DIP‑40 no soquete do TK3000, soquete DIP‑40 para o chip do Apple IIe) e as tabelas de pinos em `LEIA-ME_v1.02.pdf`. Os arquivos KiCad não são publicados aqui |
 
 ## Resumo do que se descobriu
 
@@ -23,7 +23,7 @@
 
 ## Adaptadoras
 
-Esquema e placa (KiCad 10) de duas adaptadoras, uma para a MMU e outra para a IOU. ERC sem erros; DRC sem violações, com as trilhas ainda por rotear. A tabela completa de pinos e as ressalvas estão em `adaptadoras/LEIA-ME_v1.01.pdf`.
+Esquema e placa (KiCad 10) de duas adaptadoras, uma para a MMU e outra para a IOU. ERC sem erros; DRC sem violações, com as trilhas ainda por rotear. A tabela completa de pinos e as ressalvas estão em `adaptadoras/LEIA-ME_v1.02.pdf`.
 
 ## Fontes
 
