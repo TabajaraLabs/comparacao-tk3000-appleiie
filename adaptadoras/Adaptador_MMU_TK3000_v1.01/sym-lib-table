@@ -1,4 +1,0 @@
-(sym_lib_table
-	(version 7)
-	(lib (name "TK3000_adapt")(type "KiCad")(uri "${KIPRJMOD}/../lib/TK3000_adapt.kicad_sym")(options "")(descr "Adaptadoras TK3000"))
-)
