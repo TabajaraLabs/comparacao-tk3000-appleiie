@@ -1,0 +1,1879 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\Alexandre\\Documents\\Claude\\Apple II\\Comparacao rom tk3000\\Adaptadoras_TK3000\\Adaptador_MMU_TK3000_v1.01\\Adaptador_MMU_TK3000_v1.01.kicad_sch")
+		(date "2026-12-20T16:20:32")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Adaptador MMU: TK3000 //e -> MMU do Apple IIe")
+				(company "Tabajara Labs")
+				(rev "v1.01")
+				(date "2026-12-20")
+				(source "Adaptador_MMU_TK3000_v1.01.kicad_sch")
+				(comment
+					(number "1")
+					(value "Esquema derivado da netlist do TK3000 (KiCad redesenhado) e das tabelas de pinos da MMU/IOU do Apple IIe")
+				)
+				(comment
+					(number "2")
+					(value "NAO TESTADO em placa. Veja o LEIA-ME para as ressalvas.")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "100nF")
+			(footprint "TK3000_adapt:C_Disc_P5.08mm")
+			(fields
+				(field
+					(name "Footprint") "TK3000_adapt:C_Disc_P5.08mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TK3000_adapt")
+				(part "C_100nF")
+				(description "Capacitor de desacoplamento 100 nF")
+			)
+			(property
+				(name "Sheetname")
+				(value "Adaptador_MMU_TK3000_v1.01")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Adaptador_MMU_TK3000_v1.01.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3158b658-9d0d-582a-aefd-53cbb911e01e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "TK3000_MMU_PLUG")
+			(footprint "TK3000_adapt:DIP40_Plug")
+			(fields
+				(field
+					(name "Footprint") "TK3000_adapt:DIP40_Plug")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TK3000_adapt")
+				(part "TK_MMU_PLUG")
+				(description "Plugue no soquete do MMU do TK3000 (pinagem TK3000)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Adaptador_MMU_TK3000_v1.01")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Adaptador_MMU_TK3000_v1.01.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d7914e01-e542-5be9-8553-e3fcaf9b4cbf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "21")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "APPLE_MMU_SOCKET")
+			(footprint "TK3000_adapt:DIP40_Socket")
+			(fields
+				(field
+					(name "Footprint") "TK3000_adapt:DIP40_Socket")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TK3000_adapt")
+				(part "APPLE_MMU_SOCKET")
+				(description "Soquete para o MMU do Apple IIe (pinagem Apple)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Adaptador_MMU_TK3000_v1.01")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Adaptador_MMU_TK3000_v1.01.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e9a77196-36f0-538c-b59c-1a19c4c0ecd3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "21")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "74HC08")
+			(footprint "TK3000_adapt:DIP-14_W7.62mm")
+			(fields
+				(field
+					(name "Footprint") "TK3000_adapt:DIP-14_W7.62mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "TK3000_adapt")
+				(part "74HC08")
+				(description "Quad AND 2 entradas (DIP-14)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Adaptador_MMU_TK3000_v1.01")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Adaptador_MMU_TK3000_v1.01.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b060d979-dbd9-5197-8ed5-8442e71aedb7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "11")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "TK3000_adapt")
+			(part "74HC08")
+			(description "Quad AND 2 entradas (DIP-14)")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74HC08")
+				(field
+					(name "Footprint") "TK3000_adapt:DIP-14_W7.62mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Quad AND 2 entradas (DIP-14)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1A")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "1B")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "1Y")
+					(type "output")
+				)
+				(pin
+					(num "4")
+					(name "2A")
+					(type "input")
+				)
+				(pin
+					(num "5")
+					(name "2B")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "2Y")
+					(type "output")
+				)
+				(pin
+					(num "7")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "3Y")
+					(type "output")
+				)
+				(pin
+					(num "9")
+					(name "3A")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "3B")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "4Y")
+					(type "output")
+				)
+				(pin
+					(num "12")
+					(name "4A")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "4B")
+					(type "input")
+				)
+				(pin
+					(num "14")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "TK3000_adapt")
+			(part "APPLE_MMU_SOCKET")
+			(description "Soquete para o MMU do Apple IIe (pinagem Apple)")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "APPLE_MMU_SOCKET")
+				(field
+					(name "Footprint") "TK3000_adapt:DIP40_Socket")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Soquete para o MMU do Apple IIe (pinagem Apple)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A0")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "PHI0")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Q3")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "PRAS")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "RA0")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "RA1")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "RA2")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "RA3")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "RA4")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "RA5")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "RA6")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "RA7")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "RW")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "INH")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "DMA")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "EN80")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "KBD")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "ROMEN_P19")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "ROMEN_P20")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "MD7")
+					(type "passive")
+				)
+				(pin
+					(num "22")
+					(name "RW245")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "CASEN")
+					(type "passive")
+				)
+				(pin
+					(num "24")
+					(name "CXXX")
+					(type "passive")
+				)
+				(pin
+					(num "25")
+					(name "+5V")
+					(type "passive")
+				)
+				(pin
+					(num "26")
+					(name "A15")
+					(type "passive")
+				)
+				(pin
+					(num "27")
+					(name "A14")
+					(type "passive")
+				)
+				(pin
+					(num "28")
+					(name "A13")
+					(type "passive")
+				)
+				(pin
+					(num "29")
+					(name "A12")
+					(type "passive")
+				)
+				(pin
+					(num "30")
+					(name "A11")
+					(type "passive")
+				)
+				(pin
+					(num "31")
+					(name "A10")
+					(type "passive")
+				)
+				(pin
+					(num "32")
+					(name "A9")
+					(type "passive")
+				)
+				(pin
+					(num "33")
+					(name "A8")
+					(type "passive")
+				)
+				(pin
+					(num "34")
+					(name "A7")
+					(type "passive")
+				)
+				(pin
+					(num "35")
+					(name "A6")
+					(type "passive")
+				)
+				(pin
+					(num "36")
+					(name "A5")
+					(type "passive")
+				)
+				(pin
+					(num "37")
+					(name "A4")
+					(type "passive")
+				)
+				(pin
+					(num "38")
+					(name "A3")
+					(type "passive")
+				)
+				(pin
+					(num "39")
+					(name "A2")
+					(type "passive")
+				)
+				(pin
+					(num "40")
+					(name "A1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "TK3000_adapt")
+			(part "C_100nF")
+			(description "Capacitor de desacoplamento 100 nF")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_100nF")
+				(field
+					(name "Footprint") "TK3000_adapt:C_Disc_P5.08mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Capacitor de desacoplamento 100 nF")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "TK3000_adapt")
+			(part "TK_MMU_PLUG")
+			(description "Plugue no soquete do MMU do TK3000 (pinagem TK3000)")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "TK_MMU_PLUG")
+				(field
+					(name "Footprint") "TK3000_adapt:DIP40_Plug")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Plugue no soquete do MMU do TK3000 (pinagem TK3000)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "CXXX")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "RW245")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "ROMEN")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "EN80")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "PHI0")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "PRAS")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Q3")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "RA7")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "RA6")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "RA5")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "RA0")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "RA4")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "RA3")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "RA2")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "RA1")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "A2")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "A1")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "A0")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "MD7")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "A3")
+					(type "passive")
+				)
+				(pin
+					(num "22")
+					(name "A4")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "A5")
+					(type "passive")
+				)
+				(pin
+					(num "24")
+					(name "A6")
+					(type "passive")
+				)
+				(pin
+					(num "25")
+					(name "A7")
+					(type "passive")
+				)
+				(pin
+					(num "26")
+					(name "A8")
+					(type "passive")
+				)
+				(pin
+					(num "27")
+					(name "A9")
+					(type "passive")
+				)
+				(pin
+					(num "28")
+					(name "A10")
+					(type "passive")
+				)
+				(pin
+					(num "29")
+					(name "A11")
+					(type "passive")
+				)
+				(pin
+					(num "30")
+					(name "CASEN")
+					(type "passive")
+				)
+				(pin
+					(num "31")
+					(name "A12")
+					(type "passive")
+				)
+				(pin
+					(num "32")
+					(name "A13")
+					(type "passive")
+				)
+				(pin
+					(num "33")
+					(name "A14")
+					(type "passive")
+				)
+				(pin
+					(num "34")
+					(name "A15")
+					(type "passive")
+				)
+				(pin
+					(num "35")
+					(name "KBD")
+					(type "passive")
+				)
+				(pin
+					(num "36")
+					(name "DMA")
+					(type "passive")
+				)
+				(pin
+					(num "37")
+					(name "PWRON_NC")
+					(type "passive")
+				)
+				(pin
+					(num "38")
+					(name "RW")
+					(type "passive")
+				)
+				(pin
+					(num "39")
+					(name "INH")
+					(type "passive")
+				)
+				(pin
+					(num "40")
+					(name "+5V")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "TK3000_adapt")
+			(uri "${KIPRJMOD}/../lib/TK3000_adapt.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+5V")
+			(class "Alimentacao")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "40")
+				(pinfunction "+5V_40")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "25")
+				(pinfunction "+5V_25")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "VCC_14")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "/A0")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "18")
+				(pinfunction "A0_18")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "A0_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/A1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "17")
+				(pinfunction "A1_17")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "40")
+				(pinfunction "A1_40")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/A2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "16")
+				(pinfunction "A2_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "39")
+				(pinfunction "A2_39")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/A3")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "21")
+				(pinfunction "A3_21")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "38")
+				(pinfunction "A3_38")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/A4")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "22")
+				(pinfunction "A4_22")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "37")
+				(pinfunction "A4_37")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/A5")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "23")
+				(pinfunction "A5_23")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "36")
+				(pinfunction "A5_36")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/A6")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "24")
+				(pinfunction "A6_24")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "35")
+				(pinfunction "A6_35")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/A7")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "25")
+				(pinfunction "A7_25")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "34")
+				(pinfunction "A7_34")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/A8")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "26")
+				(pinfunction "A8_26")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "33")
+				(pinfunction "A8_33")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "/A9")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "27")
+				(pinfunction "A9_27")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "32")
+				(pinfunction "A9_32")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "/A10")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "28")
+				(pinfunction "A10_28")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "31")
+				(pinfunction "A10_31")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "/A11")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "29")
+				(pinfunction "A11_29")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "30")
+				(pinfunction "A11_30")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "/A12")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "31")
+				(pinfunction "A12_31")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "29")
+				(pinfunction "A12_29")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "/A13")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "32")
+				(pinfunction "A13_32")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "28")
+				(pinfunction "A13_28")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "/A14")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "33")
+				(pinfunction "A14_33")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "27")
+				(pinfunction "A14_27")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "/A15")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "34")
+				(pinfunction "A15_34")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "26")
+				(pinfunction "A15_26")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "/CASEN")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "30")
+				(pinfunction "CASEN_30")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "23")
+				(pinfunction "CASEN_23")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "/CXXX")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "CXXX_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "24")
+				(pinfunction "CXXX_24")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "/DMA")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "36")
+				(pinfunction "DMA_36")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "16")
+				(pinfunction "DMA_16")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "/EN80")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "EN80_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "17")
+				(pinfunction "EN80_17")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "/INH")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "39")
+				(pinfunction "INH_39")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "15")
+				(pinfunction "INH_15")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "/KBD")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "35")
+				(pinfunction "KBD_35")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "18")
+				(pinfunction "KBD_18")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "/MD7")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "19")
+				(pinfunction "MD7_19")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "21")
+				(pinfunction "MD7_21")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "/PHI0")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "PHI0_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "PHI0_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "/PRAS")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "PRAS_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "PRAS_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "/Q3")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "7")
+				(pinfunction "Q3_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "Q3_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "/RA0")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "11")
+				(pinfunction "RA0_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "RA0_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "/RA1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "15")
+				(pinfunction "RA1_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "7")
+				(pinfunction "RA1_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "/RA2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "14")
+				(pinfunction "RA2_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "8")
+				(pinfunction "RA2_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "/RA3")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "13")
+				(pinfunction "RA3_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "9")
+				(pinfunction "RA3_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "/RA4")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "12")
+				(pinfunction "RA4_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "10")
+				(pinfunction "RA4_10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "/RA5")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "10")
+				(pinfunction "RA5_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "11")
+				(pinfunction "RA5_11")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "/RA6")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "9")
+				(pinfunction "RA6_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "12")
+				(pinfunction "RA6_12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "/RA7")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "8")
+				(pinfunction "RA7_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "13")
+				(pinfunction "RA7_13")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "/ROMEN")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "ROMEN_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "1Y_3")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "37")
+			(name "/ROMEN_P19")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "19")
+				(pinfunction "ROMEN_P19_19")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "1A_1")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "38")
+			(name "/ROMEN_P20")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "20")
+				(pinfunction "ROMEN_P20_20")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "1B_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "39")
+			(name "/RW")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "38")
+				(pinfunction "RW_38")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "14")
+				(pinfunction "RW_14")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "40")
+			(name "/RW245")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "RW245_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "22")
+				(pinfunction "RW245_22")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "41")
+			(name "GND")
+			(class "Alimentacao")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "20")
+				(pinfunction "GND_20")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "3B_10")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "4A_12")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "4B_13")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "2A_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "2B_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "3A_9")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "42")
+			(name "unconnected-(J1-PWRON_NC-Pad37)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "37")
+				(pinfunction "PWRON_NC_37")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "43")
+			(name "unconnected-(U1-2Y-Pad6)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "2Y_6")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "44")
+			(name "unconnected-(U1-3Y-Pad8)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "3Y_8")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(U1-4Y-Pad11)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "4Y_11")
+				(pintype "output+no_connect")
+			)
+		)
+	)
+)
